@@ -1,4 +1,42 @@
 {
-  "version": 1,
-  "packs": []
+ "version": 1,
+ "packs": [
+  {
+   "id": "2adca39f-d231-4cdc-9b1a-540da10040aa",
+   "title": "P. G. Wodehouse",
+   "authors": [
+    "P. G. Wodehouse"
+   ],
+   "series": [],
+   "entryCount": 40,
+   "scopes": {
+    "global": 0,
+    "author": 40,
+    "series": 0
+   },
+   "sampleWords": [
+    "Anatole",
+    "Barmy",
+    "Bassett",
+    "Bingo",
+    "Blandings",
+    "Byng",
+    "Cholmondeley",
+    "Craye",
+    "Dunstable",
+    "Emsworth",
+    "Featherstonehaugh",
+    "Fink-Nottle"
+   ],
+   "format": 1,
+   "fileSize": 5328,
+   "sha256": "8190fcfaa97bec5a2e7835e24854772d450e15422f8f0df8005800f21b8c628b",
+   "contentHash": "84846460d44afc9f8b01ad6ee5c832515f849fce0eeacd3bbfa48032f30ea453",
+   "submittedAt": "2026-12-18T08:38:23.078Z",
+   "updatedAt": "2026-12-18T08:38:23.078Z",
+   "filePath": "packs/2adca39f-d231-4cdc-9b1a-540da10040aa.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/2adca39f-d231-4cdc-9b1a-540da10040aa.sutrapack",
+   "status": "published"
+  }
+ ]
 }
