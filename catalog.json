@@ -2,6 +2,43 @@
  "version": 1,
  "packs": [
   {
+   "id": "9da09266-eb4e-4bca-a1d8-300305546c19",
+   "title": "Agatha Christie — Hercule Poirot",
+   "authors": [
+    "Agatha Christie"
+   ],
+   "series": [],
+   "entryCount": 117,
+   "scopes": {
+    "global": 0,
+    "author": 117,
+    "series": 0
+   },
+   "sampleWords": [
+    "Abernethie",
+    "Ackroyd",
+    "Aleppo",
+    "Allerton",
+    "Alton",
+    "Amman",
+    "Andover",
+    "Andrenyi",
+    "Angkatell",
+    "Arbuthnot",
+    "Ariadne",
+    "Aswan"
+   ],
+   "format": 1,
+   "fileSize": 15398,
+   "sha256": "d56bead682fd9c52869a37c6d8abcdc263697cc5fbd4334033ea2c9b415e03b7",
+   "contentHash": "3617af5bdcfc681bdc53bd5f28455b8a39f516cdc5ca2e984599d5cf5338cde0",
+   "submittedAt": "2026-12-18T10:06:14.305Z",
+   "updatedAt": "2026-12-18T10:06:14.305Z",
+   "filePath": "packs/9da09266-eb4e-4bca-a1d8-300305546c19.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/9da09266-eb4e-4bca-a1d8-300305546c19.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "2adca39f-d231-4cdc-9b1a-540da10040aa",
    "title": "P. G. Wodehouse",
    "authors": [

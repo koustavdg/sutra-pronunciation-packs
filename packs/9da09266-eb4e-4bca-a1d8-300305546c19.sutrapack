@@ -1,0 +1,709 @@
+{
+  "entries": [
+    {
+      "author": "Agatha Christie",
+      "respelling": "ab-er-NETH-ee",
+      "scope": "author",
+      "word": "Abernethie"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "AK-royd",
+      "scope": "author",
+      "word": "Ackroyd"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "uh-LEP-oh",
+      "scope": "author",
+      "word": "Aleppo"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "AL-er-tun",
+      "scope": "author",
+      "word": "Allerton"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "AWL-tun",
+      "scope": "author",
+      "word": "Alton"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "ah-MAHN",
+      "scope": "author",
+      "word": "Amman"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "AN-doh-ver",
+      "scope": "author",
+      "word": "Andover"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "an-DREN-yee",
+      "scope": "author",
+      "word": "Andrenyi"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "ANG-kuh-tel",
+      "scope": "author",
+      "word": "Angkatell"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "AR-buth-not",
+      "scope": "author",
+      "word": "Arbuthnot"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "air-ee-AD-nee",
+      "scope": "author",
+      "word": "Ariadne"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "AS-wahn",
+      "scope": "author",
+      "word": "Aswan"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "BEL-grayd",
+      "scope": "author",
+      "word": "Belgrade"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "BEKS-hil",
+      "scope": "author",
+      "word": "Bexhill"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "bee-AHN-kee",
+      "scope": "author",
+      "word": "Bianchi"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "BOOK",
+      "scope": "author",
+      "word": "Bouc"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "BOYNT-un",
+      "scope": "author",
+      "word": "Boynton"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "BOOL-strohd",
+      "scope": "author",
+      "word": "Bulstrode"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "BUR-tun KOKS",
+      "scope": "author",
+      "word": "Burton-Cox"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "kah-LEH",
+      "scope": "author",
+      "word": "Calais"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KAR-buh-ree",
+      "scope": "author",
+      "word": "Carbury"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "kar-LYLE",
+      "scope": "author",
+      "word": "Carlisle"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KART-rite",
+      "scope": "author",
+      "word": "Cartwright"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "kah-SET-ee",
+      "scope": "author",
+      "word": "Cassetti"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KAV-en-dish",
+      "scope": "author",
+      "word": "Cavendish"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "seh-LES-teen",
+      "scope": "author",
+      "word": "Celestine"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "CHAD-wik",
+      "scope": "author",
+      "word": "Chadwick"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "shah-TOH",
+      "scope": "author",
+      "word": "Chateau"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KRIS-toh",
+      "scope": "author",
+      "word": "Christow"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "CHUR-stun",
+      "scope": "author",
+      "word": "Churston"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "shah-TOH",
+      "scope": "author",
+      "word": "Château"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KRAYL",
+      "scope": "author",
+      "word": "Crale"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KUST",
+      "scope": "author",
+      "word": "Cust"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "DARN-lee",
+      "scope": "author",
+      "word": "Darnley"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "doh-BRUY",
+      "scope": "author",
+      "word": "Daubreuil"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "doh-VEEL",
+      "scope": "author",
+      "word": "Deauville"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "DEB-en-um",
+      "scope": "author",
+      "word": "Debenham"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "DOR-kus",
+      "scope": "author",
+      "word": "Dorcas"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "drag-oh-MEER-off",
+      "scope": "author",
+      "word": "Dragomiroff"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "doo-VEEN",
+      "scope": "author",
+      "word": "Duveen"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "EJ-wair",
+      "scope": "author",
+      "word": "Edgware"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "EN-der-bee",
+      "scope": "author",
+      "word": "Enderby"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "ENT-wiss-ul",
+      "scope": "author",
+      "word": "Entwhistle"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "es-trah-VAH-dohs",
+      "scope": "author",
+      "word": "Estravados"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "fuh-LISS-ih-tee",
+      "scope": "author",
+      "word": "Felicity"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "FER-guh-sun",
+      "scope": "author",
+      "word": "Ferguson"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "FERN-lee",
+      "scope": "author",
+      "word": "Fernly"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "fos-kah-REL-ee",
+      "scope": "author",
+      "word": "Foscarelli"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "zhuhn-VYEV",
+      "scope": "author",
+      "word": "Geneviève"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "JER-erd",
+      "scope": "author",
+      "word": "Gerrard"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "zhee-ROH",
+      "scope": "author",
+      "word": "Giraud"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "HARD-man",
+      "scope": "author",
+      "word": "Hardman"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "HAY-stingz",
+      "scope": "author",
+      "word": "Hastings"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "oh-TEH",
+      "scope": "author",
+      "word": "Hautet"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "air-KYOOL",
+      "scope": "author",
+      "word": "Hercule"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "HOB-house",
+      "scope": "author",
+      "word": "Hobhouse"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "HOB-sun",
+      "scope": "author",
+      "word": "Hobson"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "HOL-oh",
+      "scope": "author",
+      "word": "Hollow"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "HUB-erd",
+      "scope": "author",
+      "word": "Hubbard"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "ING-gul-thorp",
+      "scope": "author",
+      "word": "Inglethorp"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "iss-tan-BOOL",
+      "scope": "author",
+      "word": "Istanbul"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "JAP",
+      "scope": "author",
+      "word": "Japp"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "juh-ROO-suh-lem",
+      "scope": "author",
+      "word": "Jerusalem"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KAR-nak",
+      "scope": "author",
+      "word": "Karnak"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "KET-er-ing",
+      "scope": "author",
+      "word": "Kettering"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "LAHNS-kuh-nay",
+      "scope": "author",
+      "word": "Lansquenet"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "LETH-er-un",
+      "scope": "author",
+      "word": "Leatheran"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "LYDE-ner",
+      "scope": "author",
+      "word": "Leidner"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "LEM-un",
+      "scope": "author",
+      "word": "Lemon"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "LUK-sor",
+      "scope": "author",
+      "word": "Luxor"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "muh-KWEEN",
+      "scope": "author",
+      "word": "MacQueen"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mah-DAHM",
+      "scope": "author",
+      "word": "Madame"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mad-mwah-ZEL",
+      "scope": "author",
+      "word": "Mademoiselle"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "MAR-shul",
+      "scope": "author",
+      "word": "Marshall"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "muh-GIN-tee",
+      "scope": "author",
+      "word": "McGinty"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "muh-NAB",
+      "scope": "author",
+      "word": "McNabb"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "MED-oh-bank",
+      "scope": "author",
+      "word": "Meadowbank"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "moh-oo-RAH",
+      "scope": "author",
+      "word": "Meauhourat"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mehr-SEE",
+      "scope": "author",
+      "word": "Merci"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mer-LAN-veel",
+      "scope": "author",
+      "word": "Merlinville"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "MER-tun",
+      "scope": "author",
+      "word": "Merton"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "may-DAHM",
+      "scope": "author",
+      "word": "Mesdames"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mess-oh-puh-TAY-mee-uh",
+      "scope": "author",
+      "word": "Mesopotamia"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "may-SYUH",
+      "scope": "author",
+      "word": "Messieurs"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mee-SHEL",
+      "scope": "author",
+      "word": "Michel"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "mee-REL",
+      "scope": "author",
+      "word": "Mirelle"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "muh-SYUH",
+      "scope": "author",
+      "word": "Monsieur"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "nee-koh-LET-iss",
+      "scope": "author",
+      "word": "Nicoletis"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "NYLE",
+      "scope": "author",
+      "word": "Nile"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "OHL-sun",
+      "scope": "author",
+      "word": "Ohlsson"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "OT-er-born",
+      "scope": "author",
+      "word": "Otterbourne"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "par-DOHN",
+      "scope": "author",
+      "word": "Pardon"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "PEH-trah",
+      "scope": "author",
+      "word": "Petra"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "pwah-ROH",
+      "scope": "author",
+      "word": "Poirot"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "rah-MAHT",
+      "scope": "author",
+      "word": "Ramat"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "RATCH-it",
+      "scope": "author",
+      "word": "Ratchett"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "RAY-vunz-kroft",
+      "scope": "author",
+      "word": "Ravenscroft"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "RYE-lee",
+      "scope": "author",
+      "word": "Reilly"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "ruh-NOH",
+      "scope": "author",
+      "word": "Renauld"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "ree-KET-ee",
+      "scope": "author",
+      "word": "Richetti"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "RIJ-way",
+      "scope": "author",
+      "word": "Ridgeway"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SAT-er-thwayt",
+      "scope": "author",
+      "word": "Satterthwaite"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SAV-er-nayk",
+      "scope": "author",
+      "word": "Savernake"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SHMIT",
+      "scope": "author",
+      "word": "Schmidt"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SHY-stah",
+      "scope": "author",
+      "word": "Shaista"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SHAP-land",
+      "scope": "author",
+      "word": "Shapland"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SHEP-erd",
+      "scope": "author",
+      "word": "Sheppard"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SMER-nuh",
+      "scope": "author",
+      "word": "Smyrna"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "STAM-bool",
+      "scope": "author",
+      "word": "Stamboul"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "STYLES",
+      "scope": "author",
+      "word": "Styles"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SUG-den",
+      "scope": "author",
+      "word": "Sugden"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "SUM-er-hayz",
+      "scope": "author",
+      "word": "Summerhayes"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "UP-jon",
+      "scope": "author",
+      "word": "Upjohn"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "UP-werd",
+      "scope": "author",
+      "word": "Upward"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "OOR",
+      "scope": "author",
+      "word": "Ur"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "vwah-LAH",
+      "scope": "author",
+      "word": "Voilà"
+    },
+    {
+      "author": "Agatha Christie",
+      "respelling": "WEL-man",
+      "scope": "author",
+      "word": "Welman"
+    }
+  ],
+  "format": "sutra-pronunciation-pack",
+  "title": "Agatha Christie — Hercule Poirot",
+  "version": 1
+}
