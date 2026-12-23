@@ -2,6 +2,45 @@
  "version": 1,
  "packs": [
   {
+   "id": "f65d7ba2-ca69-4642-a72f-3f418871f6ce",
+   "title": "Hyperion Cantos (four novels)",
+   "authors": [
+    "Dan Simmons"
+   ],
+   "series": [
+    "Hyperion Cantos"
+   ],
+   "entryCount": 71,
+   "scopes": {
+    "global": 0,
+    "author": 0,
+    "series": 71
+   },
+   "sampleWords": [
+    "Hyperion",
+    "Endymion",
+    "Aenea",
+    "Raul",
+    "Brawne",
+    "Lamia",
+    "Silenus",
+    "Kassad",
+    "Moneta",
+    "Masteen",
+    "Weintraub",
+    "Duré"
+   ],
+   "format": 1,
+   "fileSize": 8059,
+   "sha256": "86d6280fca4958314d0e4f26ccda7be343c757bf83a003200a005f73bc15c1cd",
+   "contentHash": "a1dd589c1027cec88170897e31c7a47f601dd50a6a2276e4d54fb80eb5aba111",
+   "submittedAt": "2026-12-23T08:10:46.380Z",
+   "updatedAt": "2026-12-23T08:10:46.380Z",
+   "filePath": "packs/f65d7ba2-ca69-4642-a72f-3f418871f6ce.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/f65d7ba2-ca69-4642-a72f-3f418871f6ce.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "75982d0b-d912-4d92-a097-5f6c14ee3641",
    "title": "The Expanse (nine novels)",
    "authors": [
