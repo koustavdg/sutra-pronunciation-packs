@@ -2,6 +2,45 @@
  "version": 1,
  "packs": [
   {
+   "id": "2494d8a9-07f4-4007-abb7-fb62fb817f3d",
+   "title": "Dune (Original six novels)",
+   "authors": [
+    "Frank Herbert"
+   ],
+   "series": [
+    "Dune"
+   ],
+   "entryCount": 90,
+   "scopes": {
+    "global": 0,
+    "author": 0,
+    "series": 90
+   },
+   "sampleWords": [
+    "Arrakis",
+    "Arrakeen",
+    "Atreides",
+    "Harkonnen",
+    "Caladan",
+    "Carthag",
+    "Fremen",
+    "Sardaukar",
+    "Kwisatz",
+    "Haderach",
+    "Gesserit",
+    "Tleilaxu"
+   ],
+   "format": 1,
+   "fileSize": 9196,
+   "sha256": "ea8c8957f83b8974bef1e4c4756977ddf80563c3e26acb9838a8a62ba65cd75c",
+   "contentHash": "db23722b8b93c4b2be14334e8aafd5e4f6f2254af3154f3fbb0a2662995284b8",
+   "submittedAt": "2026-12-23T08:11:33.739Z",
+   "updatedAt": "2026-12-23T08:11:33.739Z",
+   "filePath": "packs/2494d8a9-07f4-4007-abb7-fb62fb817f3d.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/2494d8a9-07f4-4007-abb7-fb62fb817f3d.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "f65d7ba2-ca69-4642-a72f-3f418871f6ce",
    "title": "Hyperion Cantos (four novels)",
    "authors": [
