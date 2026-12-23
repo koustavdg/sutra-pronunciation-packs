@@ -2,6 +2,45 @@
  "version": 1,
  "packs": [
   {
+   "id": "75982d0b-d912-4d92-a097-5f6c14ee3641",
+   "title": "The Expanse (nine novels)",
+   "authors": [
+    "James S. A. Corey"
+   ],
+   "series": [
+    "The Expanse"
+   ],
+   "entryCount": 68,
+   "scopes": {
+    "global": 0,
+    "author": 0,
+    "series": 68
+   },
+   "sampleWords": [
+    "Rocinante",
+    "Avasarala",
+    "Chrisjen",
+    "Nagata",
+    "Kamal",
+    "Josephus",
+    "Aloisus",
+    "Praxidike",
+    "Prax",
+    "Melpomene",
+    "Annushka",
+    "Volovodov"
+   ],
+   "format": 1,
+   "fileSize": 7870,
+   "sha256": "9215865d40d27e8b3a9e956af5c282748ece1a22c38c5cd762b78f31918f1a69",
+   "contentHash": "51ee7d7205495b1031890096010cdfdf7270366b3b438b2b153f7ce2db0746a4",
+   "submittedAt": "2026-12-23T07:49:50.237Z",
+   "updatedAt": "2026-12-23T07:49:50.237Z",
+   "filePath": "packs/75982d0b-d912-4d92-a097-5f6c14ee3641.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/75982d0b-d912-4d92-a097-5f6c14ee3641.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "9da09266-eb4e-4bca-a1d8-300305546c19",
    "title": "Agatha Christie — Hercule Poirot",
    "authors": [
