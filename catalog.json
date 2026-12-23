@@ -78,7 +78,8 @@
    "updatedAt": "2026-12-23T08:10:46.380Z",
    "filePath": "packs/f65d7ba2-ca69-4642-a72f-3f418871f6ce.sutrapack",
    "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/f65d7ba2-ca69-4642-a72f-3f418871f6ce.sutrapack",
-   "status": "published"
+   "status": "published",
+   "verified": true
   },
   {
    "id": "75982d0b-d912-4d92-a097-5f6c14ee3641",
