@@ -2,6 +2,43 @@
  "version": 1,
  "packs": [
   {
+   "id": "e55b633d-6ae3-4e60-a042-2a345b61bce0",
+   "title": "Agatha Christie — Hercule Poirot (with phrases)",
+   "authors": [
+    "Agatha Christie"
+   ],
+   "series": [],
+   "entryCount": 382,
+   "scopes": {
+    "global": 0,
+    "author": 382,
+    "series": 0
+   },
+   "sampleWords": [
+    "Abe Ryland",
+    "Abernethie",
+    "Abu Simbel",
+    "Achille Poirot",
+    "Ackroyd",
+    "Ain Musa",
+    "Aleppo",
+    "Alexander Bonaparte Cust",
+    "Alfred Inglethorp",
+    "Ali Yusuf",
+    "Alice Ascher",
+    "Allerton"
+   ],
+   "format": 2,
+   "fileSize": 40695,
+   "sha256": "e20f8a632e0625ca6fe32126ec183b6c2a335d3109592ee772e3511596380a36",
+   "contentHash": "ed8c5271701b7929e0a37e0419337d69d9ef1d9a3bde5094c76b621eeb637d4a",
+   "submittedAt": "2026-12-29T02:48:37.823Z",
+   "updatedAt": "2026-12-29T02:48:37.823Z",
+   "filePath": "packs/e55b633d-6ae3-4e60-a042-2a345b61bce0.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/e55b633d-6ae3-4e60-a042-2a345b61bce0.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "2494d8a9-07f4-4007-abb7-fb62fb817f3d",
    "title": "Dune (Original six novels)",
    "authors": [
