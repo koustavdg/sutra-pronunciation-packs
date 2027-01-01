@@ -2,6 +2,45 @@
  "version": 1,
  "packs": [
   {
+   "id": "6aef45ed-e084-40fd-ac06-a6d80154530a",
+   "title": "The Wheel of Time",
+   "authors": [
+    "Robert Jordan"
+   ],
+   "series": [
+    "The Wheel of Time"
+   ],
+   "entryCount": 120,
+   "scopes": {
+    "global": 0,
+    "author": 0,
+    "series": 120
+   },
+   "sampleWords": [
+    "Rand al'Thor",
+    "Mat Cauthon",
+    "Perrin Aybara",
+    "Nynaeve al'Meara",
+    "Egwene al'Vere",
+    "Elayne Trakand",
+    "Moiraine Damodred",
+    "Lan Mandragoran",
+    "Aviendha",
+    "Min Farshaw",
+    "Thom Merrilin",
+    "Loial"
+   ],
+   "format": 2,
+   "fileSize": 14579,
+   "sha256": "39dda9bd8ba4f9e3444e4e951d4ddd0e724ae1b7c6aa38ec5dcab49148cf44c2",
+   "contentHash": "0d16398f1ad216bf047b82b18ae77d4222e8e5881b89fab8079f100a2a17828b",
+   "submittedAt": "2027-01-01T08:57:13.762Z",
+   "updatedAt": "2027-01-01T08:57:13.762Z",
+   "filePath": "packs/6aef45ed-e084-40fd-ac06-a6d80154530a.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/6aef45ed-e084-40fd-ac06-a6d80154530a.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "645d7fa0-8fd5-4437-a102-a9af8fd9a0c0",
    "title": "Stormlight Archive",
    "authors": [
