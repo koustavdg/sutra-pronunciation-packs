@@ -1,0 +1,1092 @@
+{
+  "format": "sutra-pronunciation-pack",
+  "version": 2,
+  "title": "Stormlight Archive - independently prepared pronunciation draft",
+  "entries": [
+    {
+      "word": "Kaladin",
+      "respelling": "KAL-ah-din",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Kaladin Stormblessed",
+      "respelling": "KAL-ah-din STORM-blest",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shallan Davar",
+      "respelling": "shuh-LAHN dah-VAR",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Jasnah Kholin",
+      "respelling": "YAZ-nuh KOH-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dalinar Kholin",
+      "respelling": "DAL-in-ar KOH-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Adolin Kholin",
+      "respelling": "AY-doh-lin KOH-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Renarin Kholin",
+      "respelling": "reh-NAH-rin KOH-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Navani Kholin",
+      "respelling": "nah-VAH-nee KOH-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Rysn Ftori",
+      "respelling": "RISS-in f-TOR-ee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shallan",
+      "respelling": "shuh-LAHN",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Jasnah",
+      "respelling": "YAZ-nuh",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dalinar",
+      "respelling": "DAL-in-ar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Adolin",
+      "respelling": "AY-doh-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Renarin",
+      "respelling": "reh-NAH-rin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Navani",
+      "respelling": "nah-VAH-nee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Szeth",
+      "respelling": "ZETH",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Eshonai",
+      "respelling": "eh-shoh-NYE",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Venli",
+      "respelling": "VEN-lee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Rlain",
+      "respelling": "RLAIN",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Taravangian",
+      "respelling": "tar-ah-VAN-jee-on",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Moash",
+      "respelling": "MOH-ash",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Teft",
+      "respelling": "TEFT",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Sigzil",
+      "respelling": "SIG-zil",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Rock",
+      "respelling": "ROK",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lopen",
+      "respelling": "LOH-pen",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dabbid",
+      "respelling": "DAB-id",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lyn",
+      "respelling": "LIN",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Rysn",
+      "respelling": "RISS-in",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lift",
+      "respelling": "LIFT",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Wyndle",
+      "respelling": "WIN-dul",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Gawx",
+      "respelling": "GAWKS",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Nale",
+      "respelling": "NAYL",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Taln",
+      "respelling": "TALN",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shalash",
+      "respelling": "shuh-LASH",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Jezrien",
+      "respelling": "JEZ-ree-en",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Kalak",
+      "respelling": "KAL-ak",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Ishar",
+      "respelling": "EYE-shar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Battar",
+      "respelling": "BAT-ar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Chana",
+      "respelling": "CHAH-nah",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Pailiah",
+      "respelling": "pay-LEE-uh",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Vedel",
+      "respelling": "VEH-del",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Tukari",
+      "respelling": "too-KAH-ree",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Hoid",
+      "respelling": "HOYD",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Wit",
+      "respelling": "WIT",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Sadeas",
+      "respelling": "SAD-ee-us",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Amaram",
+      "respelling": "AM-uh-ram",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Elhokar",
+      "respelling": "EL-hoh-kar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Gavilar",
+      "respelling": "GAV-ih-lar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Kabsal",
+      "respelling": "KAB-sal",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Mraize",
+      "respelling": "MRAZE",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Iyatil",
+      "respelling": "eye-uh-TEEL",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Axies",
+      "respelling": "AK-see-ez",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Zahel",
+      "respelling": "zah-HEL",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Azure",
+      "respelling": "AZH-er",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Vasher",
+      "respelling": "VASH-er",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Evi",
+      "respelling": "EH-vee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Rushu",
+      "respelling": "ROO-shoo",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Palona",
+      "respelling": "puh-LOH-nah",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Sebarial",
+      "respelling": "seh-BAR-ee-ul",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Tyn",
+      "respelling": "TIN",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Gaz",
+      "respelling": "GAZ",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shen",
+      "respelling": "SHEN",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Sylphrena",
+      "respelling": "sil-FREN-uh",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Pattern",
+      "respelling": "PAT-ern",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Ivory",
+      "respelling": "EYE-vor-ee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Glys",
+      "respelling": "GLISS",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Timbre",
+      "respelling": "TAM-ber",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Phendorana",
+      "respelling": "fen-doh-RAH-nah",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Notum",
+      "respelling": "NOH-tum",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Maya",
+      "respelling": "MY-uh",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Mayalaran",
+      "respelling": "my-uh-LAR-an",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Stormfather",
+      "respelling": "STORM-fah-ther",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Nightwatcher",
+      "respelling": "NYTE-wot-cher",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Sja-anat",
+      "respelling": "shah-uh-NAT",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Ba-Ado-Mishram",
+      "respelling": "bah-AH-doh-MISH-ram",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Nergaoul",
+      "respelling": "NER-gowl",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Re-Shephir",
+      "respelling": "reh-SHEH-feer",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Yelig-nar",
+      "respelling": "YEH-lig-nar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Moelach",
+      "respelling": "MOH-lak",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Ashertmarn",
+      "respelling": "ASH-ert-marn",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dai-Gonarthis",
+      "respelling": "dye-goh-NAR-this",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Chemoarish",
+      "respelling": "keh-MOH-ah-rish",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Roshar",
+      "respelling": "ROH-shar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Alethkar",
+      "respelling": "uh-LETH-kar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Kholinar",
+      "respelling": "KOH-lih-nar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Urithiru",
+      "respelling": "oo-rih-THEE-roo",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Jah Keved",
+      "respelling": "YAH KEH-ved",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shinovar",
+      "respelling": "SHIN-oh-var",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Azimir",
+      "respelling": "AZ-ih-meer",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Azir",
+      "respelling": "AH-zeer",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Thaylenah",
+      "respelling": "thay-LEH-nah",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Thaylen City",
+      "respelling": "THAY-len SIT-ee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Herdaz",
+      "respelling": "HER-daz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Iri",
+      "respelling": "EE-ree",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Rira",
+      "respelling": "REE-rah",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Emul",
+      "respelling": "EH-mool",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Tukor",
+      "respelling": "TOO-kor",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Natanatan",
+      "respelling": "nah-tah-NAH-tan",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Kharbranth",
+      "respelling": "KAR-branth",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shattered Plains",
+      "respelling": "SHAT-erd PLAYNZ",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Aimia",
+      "respelling": "AY-mee-uh",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Akinah",
+      "respelling": "ah-KEE-nah",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shadesmar",
+      "respelling": "SHAYDZ-mar",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lasting Integrity",
+      "respelling": "LAST-ing in-TEG-rih-tee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Celebrant",
+      "respelling": "SEL-eh-brant",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Kholin",
+      "respelling": "KOH-lin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Alethi",
+      "respelling": "uh-LEH-thee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Parshendi",
+      "respelling": "par-SHEN-dee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Listeners",
+      "respelling": "LISS-en-erz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Fused",
+      "respelling": "FYOOZD",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Unkalaki",
+      "respelling": "un-kuh-LAH-kee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Horneater",
+      "respelling": "HORN-ee-ter",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Azish",
+      "respelling": "AZ-ish",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Thaylen",
+      "respelling": "THAY-len",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Iriali",
+      "respelling": "ee-ree-AH-lee",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Knights Radiant",
+      "respelling": "NYTES RAY-dee-unt",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Windrunners",
+      "respelling": "WIND-run-erz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Skybreakers",
+      "respelling": "SKYE-bray-kerz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dustbringers",
+      "respelling": "DUST-bring-erz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Edgedancers",
+      "respelling": "EJ-dan-serz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Truthwatchers",
+      "respelling": "TROOTH-wot-cherz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lightweavers",
+      "respelling": "LYTE-wee-verz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Elsecallers",
+      "respelling": "ELS-kaw-lerz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Willshapers",
+      "respelling": "WILL-shay-perz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Stonewards",
+      "respelling": "STOHN-wordz",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Bondsmiths",
+      "respelling": "BOND-smiths",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Surgebinding",
+      "respelling": "SERJ-bynd-ing",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Soulcasting",
+      "respelling": "SOHL-kast-ing",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lightweaving",
+      "respelling": "LYTE-wee-ving",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Voidbinding",
+      "respelling": "VOYD-bynd-ing",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dawnshard",
+      "respelling": "DAWN-shard",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Stormlight",
+      "respelling": "STORM-lyte",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Voidlight",
+      "respelling": "VOYD-lyte",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Lifelight",
+      "respelling": "LYFE-lyte",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Warlight",
+      "respelling": "WAR-lyte",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Towerlight",
+      "respelling": "TOW-er-lyte",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Fabrial",
+      "respelling": "FAB-ree-ul",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shardblade",
+      "respelling": "SHARD-blayd",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Shardplate",
+      "respelling": "SHARD-playt",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Oathgate",
+      "respelling": "OHTH-gayt",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Oathbringer",
+      "respelling": "OHTH-bring-er",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Nahel bond",
+      "respelling": "nah-HEL BOND",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Honorblade",
+      "respelling": "ON-er-blayd",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Dawnchant",
+      "respelling": "DAWN-chant",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Vorinism",
+      "respelling": "VOR-in-iz-um",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Aharietiam",
+      "respelling": "ah-hah-ree-ET-ee-am",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Desolation",
+      "respelling": "deh-soh-LAY-shun",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Everstorm",
+      "respelling": "EH-ver-storm",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Highstorm",
+      "respelling": "HYE-storm",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Ryshadium",
+      "respelling": "rye-SHAY-dee-um",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Chasmfiend",
+      "respelling": "KAZ-um-feend",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Chull",
+      "respelling": "CHULL",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Larkin",
+      "respelling": "LAR-kin",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Santhid",
+      "respelling": "SAN-thid",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    },
+    {
+      "word": "Axehound",
+      "respelling": "AKS-hownd",
+      "scope": "series",
+      "series": "The Stormlight Archive",
+      "author": "Brandon Sanderson"
+    }
+  ]
+}

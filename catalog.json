@@ -2,6 +2,45 @@
  "version": 1,
  "packs": [
   {
+   "id": "645d7fa0-8fd5-4437-a102-a9af8fd9a0c0",
+   "title": "Stormlight Archive - independently prepared pronunciation draft",
+   "authors": [
+    "Brandon Sanderson"
+   ],
+   "series": [
+    "The Stormlight Archive"
+   ],
+   "entryCount": 155,
+   "scopes": {
+    "global": 0,
+    "author": 0,
+    "series": 155
+   },
+   "sampleWords": [
+    "Kaladin",
+    "Kaladin Stormblessed",
+    "Shallan Davar",
+    "Jasnah Kholin",
+    "Dalinar Kholin",
+    "Adolin Kholin",
+    "Renarin Kholin",
+    "Navani Kholin",
+    "Rysn Ftori",
+    "Shallan",
+    "Jasnah",
+    "Dalinar"
+   ],
+   "format": 2,
+   "fileSize": 27440,
+   "sha256": "1a3353305aa2274e28ffe900ed3f3c6692f5aa158243eb5bd1bc26bc88837a6b",
+   "contentHash": "b86f261e600489c86f8e09e0749ab803cbc29276d4c6c1096f50adbbfefdf5bd",
+   "submittedAt": "2027-01-01T08:50:40.999Z",
+   "updatedAt": "2027-01-01T08:50:40.999Z",
+   "filePath": "packs/645d7fa0-8fd5-4437-a102-a9af8fd9a0c0.sutrapack",
+   "downloadUrl": "https://raw.githubusercontent.com/koustavdg/sutra-pronunciation-packs/main/packs/645d7fa0-8fd5-4437-a102-a9af8fd9a0c0.sutrapack",
+   "status": "published"
+  },
+  {
    "id": "e55b633d-6ae3-4e60-a042-2a345b61bce0",
    "title": "Agatha Christie — Hercule Poirot (with phrases)",
    "authors": [
